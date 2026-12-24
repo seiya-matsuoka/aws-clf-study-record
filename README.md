@@ -26,20 +26,49 @@ CLF から受験すると決めた経緯を含める場合は、ここに一文�
 
 ## 使用した教材
 
-<!--
-試験対策で実際に使用した教材について、教材名、使った目的、取り組んだ範囲を整理する。
-資格対策書は書名と版、読んだ章や範囲、章末問題の使用状況を記載する。
-Ping-t は演習の種類、解いた問題数や範囲、繰り返し解いた範囲を記載する。
-Udemy は講座名、解いた模試の範囲と回数、解説の使い方を記載する。
-AWS Skill Builder は使用した講座・練習問題ごとに、名称と受講範囲や修了状況を記載する。
+| 種類              | 教材                                                                                                                                                                                                                                     | 用途                                           |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| 書籍              | [AWS認定資格試験テキスト　AWS認定 クラウドプラクティショナー　改訂第3版](https://www.sbcr.jp/product/4815625382/)（SB クリエイティブ）                                                                                                   | 試験範囲の知識を体系的に整理する               |
+| Ping-t            | [最強WEB問題集 AWS クラウドプラクティショナー(CLF-C02)](https://mondai.ping-t.com/g/articles/213)                                                                                                                                        | CLF-C02 の問題演習を行う                       |
+| Udemy             | [【CLF-C02版】最多合格実績のAWS 認定クラウドプラクティショナー 模擬試験問題集（6回分390問）](https://www.udemy.com/course/aws-4260/)                                                                                                     | 本試験を想定した形式で演習し、理解度を確認する |
+| AWS Skill Builder | [AWS Cloud Practitioner Essentials (日本語実写版)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-/J3USM8JWUK?parentId=ARPRRYQVE4)                                                                          | AWS の基本概念や主要サービスを学ぶ             |
+| AWS Skill Builder | [Domain 1 Review: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/QQG3HTG5X9/domain-1-review-aws-certified-cloud-practitioner-clfc02--/8FB9E44XJS?parentId=ARPRRYQVE4)                               | クラウドのコンセプトを復習する                 |
+| AWS Skill Builder | [Domain 2 Review: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/C2QPSGKG9W/domain-2-review-aws-certified-cloud-practitioner-clfc02--/PDETZ3EDK2?parentId=ARPRRYQVE4)                               | セキュリティとコンプライアンスを復習する       |
+| AWS Skill Builder | [Domain 3 Review: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/D42FCU5QXG/domain-3-review-aws-certified-cloud-practitioner-clfc02--/TEMU3BPKNB?parentId=ARPRRYQVE4)                               | クラウドテクノロジーとサービスを復習する       |
+| AWS Skill Builder | [Domain 4 Review: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/SZH438F6RP/domain-4-review-aws-certified-cloud-practitioner-clfc02--/5GW1A7UZF3?parentId=ARPRRYQVE4)                               | 請求、料金、サポートを復習する                 |
+| AWS Skill Builder | [Official Practice Question Set: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--/7Z82N2MBYU?parentId=ARPRRYQVE4) | 公式練習問題で出題形式を確認する               |
 
-| 教材 | 用途 | 実施範囲 |
-| --- | --- | --- |
-| 資格対策書 |  |  |
-| Ping-t |  |  |
-| Udemy の模擬試験問題集 |  |  |
-| AWS Skill Builder |  |  |
+<!--
+対策書は読んだ章や範囲、章末問題の使用状況を記載する。
+Ping-t は演習の種類、問題数や範囲、復習した範囲を記載する。
+Udemy は取り組んだ模試とその回数、解説の使い方を記載する。
 -->
+
+### AWS Skill Builder の受講実績
+
+![AWS Skill Builder のトレーニングアクティビティ。6 件の教材の完了状況、開始日、完了日、所要時間を表示している。](screenshots/aws-skill-builder-training-activity.png)
+
+### Udemy の演習実績
+
+#### 基本レベル
+
+![Udemy の模擬試験（基本レベル①）の演習結果（2 回分）](screenshots/udemy-basic-level-01.png)
+
+![Udemy の模擬試験（基本レベル②）の演習結果（2 回分）](screenshots/udemy-basic-level-02.png)
+
+#### 本番レベル
+
+![Udemy の模擬試験（本番レベル①）の演習結果（2 回分）](screenshots/udemy-exam-level-01.png)
+
+![Udemy の模擬試験（本番レベル②）の演習結果（2 回分）](screenshots/udemy-exam-level-02.png)
+
+![Udemy の模擬試験（本番レベル③）の演習結果（2 回分）](screenshots/udemy-exam-level-03.png)
+
+![Udemy の模擬問題（本番レベル④）の演習結果（2 回分）](screenshots/udemy-exam-level-04.png)
+
+### Ping-t の演習実績
+
+![Ping-t の全体実績。未出題 400 問、ミス 32 問、ヒット 106 問、コンボ 0 問。](screenshots/ping-t-overall-progress.png)
 
 ## 学習の進め方
 
