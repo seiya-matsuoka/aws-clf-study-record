@@ -1,9 +1,14 @@
 # AWS Certified Cloud Practitioner（CLF-C02）合格までの学習記録
 
+<img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner の認定バッジ" width="160" />
+
 ## 受験概要
 
+2026 年 12 月 20 日に AWS Certified Cloud Practitioner（CLF-C02）を受験し、換算スコア 890 点（1,000 点満点、合格基準 700 点）で合格した。
+
+[AWS 公式試験ガイド](https://docs.aws.amazon.com/ja_jp/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html)
+
 <!--
-受験した試験名と試験コード、受験日、合否を簡潔に記載する。
 試験対策期間が分かったら、「約○週間」のように短く添える。
 -->
 
@@ -97,20 +102,4 @@ CLF 向けの対策を始めた日または時期と、受験までの期間を�
 <!--
 読書と問題演習をどう組み合わせたか、どの段階で模試や公式教材を使ったかを記載する。
 間違えた問題や理解が曖昧だった箇所を、何を使ってどう確認し直したかを記載する。
--->
-
-## 学習・受験の結果
-
-### 問題演習・模試の結果
-
-<!--
-模試の正答率や、初回から解き直しまでの変化など、確認できる結果を記載する。
-数値には教材名と、どの模試・どの回の結果かを添える。
--->
-
-### 本試験の結果
-
-<!--
-CLF-C02 の合格結果を記載する。
-本試験のスコアや分野別の評価は、掲載する場合にここへ添える。
 -->
