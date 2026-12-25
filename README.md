@@ -8,12 +8,10 @@
 
 [AWS 公式試験ガイド](https://docs.aws.amazon.com/ja_jp/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html)
 
+試験対策期間は、2026 年 12 月 8 日から受験日までの約 2 週間だった。
+
 今後のキャリアを見据え、AWS の知識を体系的に身につけるため、認定資格の取得を目指した。
 最初の資格には、クラウドの基本概念と AWS の主要サービスを幅広く扱う CLF を選んだ。
-
-<!--
-試験対策期間が分かったら、「約○週間」のように短く添える。
--->
 
 ## AWS の個人学習に使用した教材
 
@@ -35,8 +33,8 @@ CLF 対策を始めた時点で、エンジニアとしての実務経験は約 
 | 種類              | 教材                                                                                                                                                                                                                                     | 用途                                           |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
 | 書籍              | [AWS認定資格試験テキスト　AWS認定 クラウドプラクティショナー　改訂第3版](https://www.sbcr.jp/product/4815625382/)（SB クリエイティブ）                                                                                                   | 試験範囲の知識を体系的に整理する               |
-| Ping-t            | [最強WEB問題集 AWS クラウドプラクティショナー(CLF-C02)](https://mondai.ping-t.com/g/articles/213)                                                                                                                                        | CLF-C02 の問題演習を行う                       |
 | Udemy             | [【CLF-C02版】最多合格実績のAWS 認定クラウドプラクティショナー 模擬試験問題集（6回分390問）](https://www.udemy.com/course/aws-4260/)                                                                                                     | 本試験を想定した形式で演習し、理解度を確認する |
+| Ping-t            | [最強WEB問題集 AWS クラウドプラクティショナー(CLF-C02)](https://mondai.ping-t.com/g/articles/213)                                                                                                                                        | CLF-C02 の問題演習を行う                       |
 | AWS Skill Builder | [AWS Cloud Practitioner Essentials (日本語実写版)](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials-/J3USM8JWUK?parentId=ARPRRYQVE4)                                                                          | AWS の基本概念や主要サービスを学ぶ             |
 | AWS Skill Builder | [Domain 1 Review: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/QQG3HTG5X9/domain-1-review-aws-certified-cloud-practitioner-clfc02--/8FB9E44XJS?parentId=ARPRRYQVE4)                               | クラウドのコンセプトを復習する                 |
 | AWS Skill Builder | [Domain 2 Review: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/C2QPSGKG9W/domain-2-review-aws-certified-cloud-practitioner-clfc02--/PDETZ3EDK2?parentId=ARPRRYQVE4)                               | セキュリティとコンプライアンスを復習する       |
@@ -44,15 +42,18 @@ CLF 対策を始めた時点で、エンジニアとしての実務経験は約 
 | AWS Skill Builder | [Domain 4 Review: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/SZH438F6RP/domain-4-review-aws-certified-cloud-practitioner-clfc02--/5GW1A7UZF3?parentId=ARPRRYQVE4)                               | 請求、料金、サポートを復習する                 |
 | AWS Skill Builder | [Official Practice Question Set: AWS Certified Cloud Practitioner (CLF-C02 - 日本語)](https://skillbuilder.aws/learn/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--/7Z82N2MBYU?parentId=ARPRRYQVE4) | 公式練習問題で出題形式を確認する               |
 
+## 教材ごとの学習実績
+
 <!--
-対策書は読んだ章や範囲、章末問題の使用状況を記載する。
-Ping-t は演習の種類、問題数や範囲、復習した範囲を記載する。
+書籍の章末問題の使用状況は、分かる範囲で補う。
 Udemy は取り組んだ模試とその回数、解説の使い方を記載する。
+Ping-t は演習の種類、問題数や範囲、復習した範囲を記載する。
 -->
 
-### AWS Skill Builder の受講実績
+### 書籍の学習実績
 
-![AWS Skill Builder のトレーニングアクティビティ。6 件の教材の完了状況、開始日、完了日、所要時間を表示している。](screenshots/aws-skill-builder-training-activity.png)
+初回は全ページを順に読み通した。
+復習では、主要サービスの基本は押さえられたと判断し、設計・アーキテクチャ、運用、ベストプラクティスに関する箇所を中心に拾い読みした。
 
 ### Udemy の演習実績
 
@@ -76,15 +77,11 @@ Udemy は取り組んだ模試とその回数、解説の使い方を記載す�
 
 ![Ping-t の全体実績。未出題 400 問、ミス 32 問、ヒット 106 問、コンボ 0 問。](screenshots/ping-t-overall-progress.png)
 
+### AWS Skill Builder の受講実績
+
+![AWS Skill Builder のトレーニングアクティビティ。6 件の教材の完了状況、開始日、完了日、所要時間を表示している。](screenshots/aws-skill-builder-training-activity.png)
+
 ## 学習の進め方
-
-### 試験対策の期間と学習時間
-
-<!--
-CLF 向けの対策を始めた日または時期と、受験までの期間を記載する。
-合計の学習時間や、通勤・昼休憩などに使った時間の目安を、分かる範囲で記載する。
-概算には「約」を付ける。
--->
 
 ### 時期ごとの取り組み
 
