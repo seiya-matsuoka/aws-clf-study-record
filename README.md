@@ -75,9 +75,14 @@ Ping-t は演習の種類、問題数や範囲、復習した範囲を記載す�
 
 ### Ping-t の演習実績
 
+全分野を選択し、未出題の問題をランダムな順番で解いた。
+
 ![Ping-t の全体実績。未出題 400 問、ミス 32 問、ヒット 106 問、コンボ 0 問。](screenshots/ping-t-overall-progress.png)
 
 ### AWS Skill Builder の受講実績
+
+動画講座は倍速で視聴した。
+キャプチャに表示されている AWS Cloud Practitioner Essentials と公式練習問題の開始日（12 月 17 日）は、実施した日ではなく講座の画面を開いた日である。
 
 ![AWS Skill Builder のトレーニングアクティビティ。6 件の教材の完了状況、開始日、完了日、所要時間を表示している。](screenshots/aws-skill-builder-training-activity.png)
 
