@@ -2,6 +2,8 @@
 
 <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner の認定バッジ" width="160" />
 
+2026 年 12 月 26 日 記載
+
 ## 受験概要
 
 2026 年 12 月 20 日に AWS Certified Cloud Practitioner（CLF-C02）を受験し、換算スコア 890 点（1,000 点満点、合格基準 700 点）で合格した。
